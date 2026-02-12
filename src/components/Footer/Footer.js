@@ -41,7 +41,7 @@ const Footer = () => {
               <ul className="links-list">
                 <li>
                   <a href="/" className="footer-link">
-                    <ChevronRight size={14} /> Homes
+                    <ChevronRight size={14} /> Home
                   </a>
                 </li>
                 <li>
