@@ -26,8 +26,19 @@ const Navbar = () => {
       <div className="navbar-container">
         {/* Logo */}
         <div className="logo">
-          <NavLink to="/" className="logo-text" onClick={closeMobileMenu}>
-            ENIGOAL
+          <NavLink
+            to="/"
+            onClick={closeMobileMenu}
+            style={{ display: 'block' }}
+          >
+            <img
+              src={require("../../../src/assets/Image/Media.png")}
+              alt="Enigoal Logo"
+              style={{
+                width: "150px", 
+                objectFit: "contain",
+              }}
+            />
           </NavLink>
         </div>
 
@@ -46,7 +57,13 @@ const Navbar = () => {
             <span className="dropdown-trigger">
               Services <ChevronDown size={16} />
             </span>
-
+            {/* Business Incorporation
+Funding Assistance
+Registration
+Certifications
+Digital Marketing
+Tax Filing
+Compliances */}
             <div className="dropdown-menu">
               <NavLink
                 to="/business-funding"
@@ -55,7 +72,7 @@ const Navbar = () => {
                 }
                 onClick={closeMobileMenu}
               >
-                Business Funding
+                Business Incorporation
               </NavLink>
               <NavLink
                 to="/startup-funding"
@@ -64,7 +81,7 @@ const Navbar = () => {
                 }
                 onClick={closeMobileMenu}
               >
-                Startup Funding
+                Funding Assistance
               </NavLink>
               <NavLink
                 to="/loan-services"
@@ -73,7 +90,7 @@ const Navbar = () => {
                 }
                 onClick={closeMobileMenu}
               >
-                Loan Services
+                Registration
               </NavLink>
               <NavLink
                 to="/investment"
@@ -82,8 +99,17 @@ const Navbar = () => {
                 }
                 onClick={closeMobileMenu}
               >
-                Investment Solutions
+                Certifications
               </NavLink>
+              {/* <NavLink
+                to="/investment"
+                className={({ isActive }) =>
+                  `dropdown-item ${isActive ? "active" : ""}`
+                }
+                onClick={closeMobileMenu}
+              >
+                Digital Marketing
+              </NavLink> */}
             </div>
           </div>
 

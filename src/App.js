@@ -1,12 +1,10 @@
-import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import "./App.css";
 import HomePage from "./pages/HomePage";
 import SuccessStoriesPage from "./pages/SuccessStoriesPage";
 import AboutPage from "./pages/AboutPage";
 import BlogPage from "./pages/BlogPage";
-import ContactPage from "./pages/ContactPage";
-import BusinessFunding from "./pages/BusinessFunding";
+import ContactPage from "./pages/ContactPage"; 
 import BusinessFundingPage from "./pages/BusinessFunding";
 
 function App() {
@@ -25,7 +23,7 @@ function App() {
             path="/startup-funding"
             element={
               <div style={{ padding: "100px 20px" }}>
-                <h1>Startup Funding Page</h1>
+                <h1>Funding Assistance Comming Soon</h1>
               </div>
             }
           />
@@ -33,7 +31,7 @@ function App() {
             path="/loan-services"
             element={
               <div style={{ padding: "100px 20px" }}>
-                <h1>Loan Services Page</h1>
+                <h1>RegistrationF Comming Soon</h1>
               </div>
             }
           />
@@ -41,7 +39,7 @@ function App() {
             path="/investment"
             element={
               <div style={{ padding: "100px 20px" }}>
-                <h1>Investment Solutions Page</h1>
+                <h1>Certificate Comming Soon</h1>
               </div>
             }
           />

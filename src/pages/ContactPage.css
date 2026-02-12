@@ -737,4 +737,18 @@ select.form-input {
     padding: 0.75rem 1.5rem;
     font-size: 0.9rem;
   }
+.div-image {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
 }
+
+.div-image img {
+  width: 300px; /* Same width */
+  height: 200px; /* Same height */
+  object-fit: contain; /* OR 'cover' based on preference */
+  border: 1px solid #ccc; /* Optional border */
+}
+}
+

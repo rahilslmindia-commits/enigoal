@@ -18,7 +18,7 @@ import {
   Zap,
   Target,
   Headphones,
-  MessageCircle, // WhatsApp icon is actually MessageCircle
+  MessageCircle,  
   Star,
   TrendingUp,
 } from "lucide-react";
@@ -67,22 +67,22 @@ const ContactPage = () => {
     {
       icon: <Phone />,
       title: "Call Us",
-      detail: "+91 9511428816",
+      detail: "+91 7624035002",
       description: "Mon - Sat, 9 AM - 7 PM",
       color: "#667eea",
     },
     {
       icon: <Mail />,
       title: "Email Us",
-      detail: "contact@enigoal.co.in",
+      detail: "lmindiaservice@gmail.com",
       description: "Response within 24 hours",
       color: "#f093fb",
     },
     {
       icon: <MapPin />,
       title: "Visit Us",
-      detail: "VDS Business Park, Noida",
-      description: "Sector-63, Uttar Pradesh 201302",
+      detail: "329 Siddhi Vinayak Arcade, Vasna Rd, Parvinnagar, Gupta Nagar",
+      description: "Vasna, Ahmedabad, Gujarat 380007",
       color: "#4facfe",
     },
     {
@@ -214,9 +214,9 @@ const ContactPage = () => {
                     For urgent funding opportunities or time-sensitive
                     compliance requirements, call our emergency helpline.
                   </p>
-                  <a href="tel:+919511428816" className="urgent-phone">
+                  <a href="tel:+917624035002" className="urgent-phone">
                     <Phone size={20} />
-                    <span>Call Now: +91 9511428816</span>
+                    <span>Call Now: +91 7624035002</span>
                   </a>
 
                   <div className="office-hours">
@@ -243,11 +243,19 @@ const ContactPage = () => {
                       <MessageCircle className="whatsapp-icon" />
                       <div>
                         <h4>Prefer WhatsApp? Let's Chat!</h4>
+                          <a
+                href="https://whatsapp.com/channel/0029Vb7dNva2975Ark5OJ60s"
+                target="_blank"
+                rel="noreferrer"
+                className="whatsapp"
+              > 
+              </a>
                         <p>Get instant answers and quick consultation</p>
                       </div>
                     </div>
                     <a
-                      href="https://wa.me/7624035002"
+                                    href="https://whatsapp.com/channel/0029Vb7dNva2975Ark5OJ60s"
+
                       target="_blank"
                       rel="noopener noreferrer"
                       className="whatsapp-button"
@@ -256,7 +264,16 @@ const ContactPage = () => {
                       <span>Chat on WhatsApp</span>
                       <ArrowRight size={16} />
                     </a>
-                    <FaWhatsapp className="whatsapp-icon" />
+                    {/* <FaWhatsapp className="whatsapp-icon" /> */}
+                      {/* <a
+                href="https://whatsapp.com/channel/0029Vb7dNva2975Ark5OJ60s"
+                target="_blank"
+                rel="noreferrer"
+                className="whatsapp"
+              >
+                WhatsApp
+              </a> */}
+                 
                   </div>
                 </div>
               </div>
@@ -324,7 +341,7 @@ const ContactPage = () => {
                         name="email"
                         value={formData.email}
                         onChange={handleChange}
-                        placeholder="your.email@example.com"
+                        placeholder="lmindiaservice@gmail.com"
                         className="form-input"
                         required
                       />
@@ -343,7 +360,7 @@ const ContactPage = () => {
                         name="mobile"
                         value={formData.mobile}
                         onChange={handleChange}
-                        placeholder="+91 9876543210"
+                        placeholder="+91 7624035002"
                         className="form-input"
                         required
                       />
@@ -423,9 +440,34 @@ const ContactPage = () => {
                     <Send size={20} />
                     <span>Send Message</span>
                   </button>
+
                 </form>
               </div>
             </div>
+          </div>
+          <div style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            gap: '30px',
+            margin: '20px 0'
+          }}>
+            <img
+              src={require('../assets/Image/Goverment.png')}
+              alt="Government partnership and recognition logos"
+              style={{ 
+                height: '300px',
+                objectFit: 'contain'
+              }}
+            />
+            <img
+              src={require('../assets/Image/Management.jpg')}
+              alt="Professional business management team"
+              style={{ 
+                height: '300px',
+                objectFit: 'contain'
+              }}
+            />
           </div>
         </div>
       </div>
@@ -450,16 +492,6 @@ const ContactPage = () => {
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-      {/* <footer className="contact-footer">
-        <div className="container">
-          <p>
-            © 2026 Enigoal. All rights reserved. | contact@enigoal.co.in | +91
-            7624 035 002
-          </p>
-        </div>
-      </footer> */}
 
       <Footer />
     </div>

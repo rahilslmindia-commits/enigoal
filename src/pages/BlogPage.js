@@ -2,8 +2,7 @@ import React, { useState } from "react";
 import Navbar from "../components/Navbar/Navbar";
 import Footer from "../components/Footer/Footer";
 import "./BlogPage.css";
-import {
-  Search,
+import { 
   Clock,
   User,
   Calendar,
@@ -16,32 +15,20 @@ import {
   Award,
   Mail,
   ArrowRight,
-  ChevronRight,
-  ExternalLink,
+  ChevronRight, 
   Newspaper,
   Users,
   Star,
 } from "lucide-react";
 
 const BlogPage = () => {
-  const [activeCategory, setActiveCategory] = useState("All");
-  const [searchQuery, setSearchQuery] = useState("");
+  const [activeCategory, setActiveCategory] = useState("All"); 
 
   const stats = [
     { icon: <FileText />, value: "50+", label: "Expert Articles" },
     { icon: <Users />, value: "10K+", label: "Monthly Readers" },
     { icon: <Clock />, value: "Weekly", label: "New Content" },
     { icon: <Star />, value: "Free", label: "Always" },
-  ];
-
-  const categories = [
-    "All",
-    "Funding",
-    "Incorporation",
-    "Compliance",
-    "Marketing",
-    "Government Schemes",
-    "Certification",
   ];
 
   const blogPosts = [
@@ -125,10 +112,10 @@ const BlogPage = () => {
     },
   ];
 
-  const filteredPosts =
-    activeCategory === "All"
-      ? blogPosts
-      : blogPosts.filter((post) => post.category === activeCategory);
+  // Filter posts based on active category
+  const filteredPosts = activeCategory === "All" 
+    ? blogPosts 
+    : blogPosts.filter((post) => post.category === activeCategory);
 
   const getCategoryIcon = (category) => {
     switch (category) {
@@ -148,6 +135,9 @@ const BlogPage = () => {
         return <FileText size={16} />;
     }
   };
+
+  // Get all unique categories from blogPosts
+  const categories = ["All", ...new Set(blogPosts.map(post => post.category))];
 
   return (
     <div className="blog-page">
@@ -187,7 +177,23 @@ const BlogPage = () => {
         </div>
       </section>
 
-      {/* Search & Categories */}
+      {/* Categories Section */}
+      <section className="categories-section">
+        <div className="container">
+          <div className="categories-container">
+            {categories.map((category) => (
+              <button
+                key={category}
+                className={`category-btn ${activeCategory === category ? "active" : ""}`}
+                onClick={() => setActiveCategory(category)}
+              >
+                {getCategoryIcon(category)}
+                <span>{category}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Featured Article */}
       <section className="featured-article">

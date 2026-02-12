@@ -1,4 +1,4 @@
-import React from "react";
+
 import "./Footer.css";
 import { Phone, Mail, MapPin, Heart, ChevronRight } from "lucide-react";
 
@@ -12,17 +12,15 @@ const Footer = () => {
             {/* <h2 className="footer-logo">ENIGOAL</h2> */}
 
             <img
-              src={require("../../../src/assets/Image/logo.jpeg")}
+              src={require("../../../src/assets/Image/Media.png")}
               alt="Enigoal Logo"
               style={{
                 width: "150px",
-                height: "50px",
+                height: "90px",
                 objectFit: "contain",
                 borderRadius: "8px",
                 boxShadow: "0 4px 12px rgba(0, 0, 0, 0.1)",
-                padding: "10px",
-                backgroundColor: "#ffffff",
-                border: "2px solid #e0e7ff",
+
               }}
             />
             <p className="footer-description">
@@ -69,7 +67,6 @@ const Footer = () => {
               </ul>
             </div>
 
-            {/* Important Links */}
             <div className="links-column">
               <h3 className="links-title">Important Links</h3>
               <ul className="links-list">
@@ -98,16 +95,16 @@ const Footer = () => {
                 <li className="contact-item">
                   <Phone size={16} className="contact-icon" />
                   <div>
-                    <span className="contact-text">+91 7624 035 002</span>
+                    <span className="contact-text">+91 7624035002</span>
                     <span className="contact-subtext">
-                      Mon - Sat, 10 AM - 6 PM
+                      Mon - Sat, 10 AM - 7 PM
                     </span>
                   </div>
                 </li>
                 <li className="contact-item">
                   <Mail size={16} className="contact-icon" />
                   <div>
-                    <span className="contact-text">contact@enigoal.co.in</span>
+                    <span className="contact-text">lmindiaservice@gmail.com</span>
                     <span className="contact-subtext">
                       We'll respond within 24hrs
                     </span>
@@ -117,10 +114,10 @@ const Footer = () => {
                   <MapPin size={16} className="contact-icon" />
                   <div>
                     <span className="contact-text">
-                      108, H Block-159, VDS business park Near Ginger hotel
+                      329 Siddhi Vinayak Arcade, Vasna Rd, Parvinnagar, Gupta Nagar,Vasna
                     </span>
                     <span className="contact-subtext">
-                      Noida Sector-63 Uttar Pradesh 201302
+                      Ahmedabad, Gujarat 380007
                     </span>
                   </div>
                 </li>

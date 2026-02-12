@@ -136,7 +136,7 @@ const CustomInputForm = () => {
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
-                    placeholder="your.email@example.com"
+                    placeholder="lmindiaservice@gmail.com"
                     className="form-input"
                     required
                   />
@@ -154,7 +154,7 @@ const CustomInputForm = () => {
                     name="mobile"
                     value={formData.mobile}
                     onChange={handleChange}
-                    placeholder="+91 9876543210"
+                    placeholder="+91 7624035002"
                     className="form-input"
                     required
                   />

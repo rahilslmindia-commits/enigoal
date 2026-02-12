@@ -1,4 +1,3 @@
-import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import Navbar from "../components/Navbar/Navbar";
 import Footer from "../components/Footer/Footer";
@@ -135,7 +134,7 @@ const BusinessFundingPage = () => {
           <div className="hero-content">
             <h1 className="hero-title">
               Comprehensive{" "}
-              <span className="highlight">Business Solutions</span>
+              <span style={{color:'blue'}}>Business Solutions</span>
             </h1>
             <p className="hero-description">
               From business incorporation to scaling operations, we provide
@@ -164,9 +163,11 @@ const BusinessFundingPage = () => {
       <section className="services-overview">
         <div className="container">
           <div className="section-header">
-            <h2 className="section-title">
-              Our <span className="highlight">Comprehensive Services</span>
+            <h2 style={{color:'red'}}>
+              Our <br/>
+              <span className="highlight">Comprehensive Services</span>
             </h2>
+            <br/>
             <p className="section-subtitle">
               One-stop solution for all your business needs. From incorporation
               to scaling, we've got you covered at every step.
